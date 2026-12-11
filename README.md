@@ -62,12 +62,8 @@
 
 <div align="center">
 
-[GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yashchaudhary29&theme=radical)
-
-[Repos](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yashchaudhary29&theme=radical)
-
-[Commits](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yashchaudhary29&theme=radical)
-
+[Followers](https://img.shields.io/github/followers/yashchaudhary29?style=for-the-badge&color=blue)
+[Stars](https://img.shields.io/github/stars/yashchaudhary29?style=for-the-badge&color=yellow)
 </div>
 
 ---
