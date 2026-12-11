@@ -62,45 +62,20 @@
 
 <div align="center">
 
-[Followers](https://img.shields.io/github/followers/yashchaudhary29?style=for-the-badge&color=blue)
-[Stars](https://img.shields.io/github/stars/yashchaudhary29?style=for-the-badge&color=yellow)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=react-dark&hide_border=true)
+
 </div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-[![Project 1](https://github-readme-stats.vercel.app/api/pin/?username=yashchaudhary29&repo=REPO_NAME_1&theme=radical)](https://github.com/yashchaudhary29/REPO_NAME_1)
-[![Project 2](https://github-readme-stats.vercel.app/api/pin/?username=yashchaudhary29&repo=REPO_NAME_2&theme=radical)](https://github.com/yashchaudhary29/REPO_NAME_2)
-
-</div>
-
 | Project | Description | Tech | Links |
 |---|---|---|---|
-| **E-Commerce App** | Full stack shopping app with JWT auth, cart, payments | Spring Boot, React, MySQL | [Code](https://github.com/yashchaudhary29/REPO) · [Live](https://your-demo.com) |
+| **E-Commerce App** | Full stack shopping app with JWT auth, cart, payments | Spring Boot, React, MySQL | [Code](https://github.com/yashchaudhary29/REPO) |
 | **Task Manager API** | REST API with role-based access, Swagger docs | Spring Boot, PostgreSQL, Docker | [Code](https://github.com/yashchaudhary29/REPO) |
-| **Blog Platform** | CRUD, pagination, search, comments | Spring MVC, Angular, MongoDB | [Code](https://github.com/yashchaudhary29/REPO) |
-
----
-
-## 🔀 My Open Source / Pull Requests
-
-- ✅ [PR title 1](https://github.com/OWNER/REPO/pull/1) – short note on what you fixed
-- ✅ [PR title 2](https://github.com/OWNER/REPO/pull/2) – short note
-
-[![My PRs](https://img.shields.io/badge/View%20All%20My%20PRs-181717?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Ayashchaudhary29+is%3Amerged)
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=yashchaudhary29&theme=radical&row=1&column=7)
-
-</div>
+| **Agency Managemet System** | CRUD, JDBC, MYSQL| JAVA, JDBC, MYSQL | [Code](https://github.com/yashchaudhary29/REPO) |
 
 ---
 
