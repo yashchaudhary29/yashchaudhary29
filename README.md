@@ -62,13 +62,11 @@
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=yashchaudhary29&show_icons=true&theme=radical&count_private=true&include_all_commits=true)
+[GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yashchaudhary29&theme=radical)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yashchaudhary29&layout=compact&theme=radical)
+[Repos](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yashchaudhary29&theme=radical)
 
-![Streak](https://streak-stats.demolab.com?user=yashchaudhary29&theme=radical)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yashchaudhary29&theme=radical&hide_border=true)
+[Commits](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yashchaudhary29&theme=radical)
 
 </div>
 
