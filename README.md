@@ -71,13 +71,17 @@
 
 ## 📊 GitHub Stats
 
+<div align="center">
+
 [![GitHub Streak](https://streak-stats.demolab.com?user=yashchaudhary29&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yashchaudhary29&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yashchaudhary29&layout=compact&theme=tokyonight&hide_border=true)
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yashchaudhary29&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[Activity Graph](https://ghchart.rshah.org/yashchaudhary29)
+
+</div>
 
 ---
 
