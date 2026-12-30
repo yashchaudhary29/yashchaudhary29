@@ -2,8 +2,7 @@
 ### Java Backend Engineer | Spring Boot • System Design • DSA in Java
 Final-year B.Tech CSE student @ AKTU (Class of 2027) • Working knowledge of React.js for API & MVP wiring
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00F2FF?style=for-the-badge&logo=vercel&logoColor=black)]
-(https://mypage-phi-blush.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00F2FF?style=for-the-badge&logo=vercel&logoColor=black)](https://mypage-phi-blush.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-chaudhary-1a633233b)
 [![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yash___2404)
 [![Gmail](https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yc2670235@gmail.com)
@@ -45,11 +44,11 @@ Final-year B.Tech CSE student @ AKTU (Class of 2027) • Working knowledge of Re
 ## 💻 Competitive Programming & DSA Stats
 
 <p align="left">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/yash2404?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
 </p>
 
 <p align="left">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=YOUR_CODEFORCES_HANDLE&theme=tokyonight" alt="Codeforces Stats" />
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=yash2404&theme=tokyonight" alt="Codeforces Stats" />
 </p>
 
 ---
